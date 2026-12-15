@@ -1,0 +1,15 @@
+// Cloudflare Workers static-assets config for fourfoldmidi.app. Committed so the build uses it
+// instead of generating one (the generated one served itself and .gitignore as public files).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fourfoldmidi-site",
+  "compatibility_date": "2026-12-08",
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
