@@ -4,6 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fourfold: how to use the app</title>
+<meta name="description" content="How to use Fourfold, the four-lane MIDI sequencer for iPad: every part of the screen, getting started, playing live and drum mode.">
+<link rel="canonical" href="https://fourfoldmidi.app/guide/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fourfold">
+<meta property="og:title" content="Fourfold: how to use the app">
+<meta property="og:description" content="Every part of the screen, getting started, playing live and drum mode.">
+<meta property="og:image" content="https://fourfoldmidi.app/assets/overview.jpg">
+<meta property="og:url" content="https://fourfoldmidi.app/guide/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
 <style>
   :root { --ink:#1b1d22; --muted:#5b616e; --line:#d9dce3; --bg:#fafaf7; --card:#fff; --accent:#2d5b7a; --dark:#16181d; }
   * { box-sizing: border-box; }
@@ -53,9 +64,17 @@
   dl.ref dd { margin:2px 0 0 0; font-size:0.95rem; }
   dl.gloss { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:6px 16px 12px; margin-bottom:14px; }
   footer { margin-top: 44px; color: var(--muted); font-size: 0.85rem; }
+  /* site bar (fourfoldmidi.app) */
+  .ffbar { background:#15161A; border-top:4px solid; border-image: linear-gradient(90deg,#F25959 0 25%,#59BFF2 25% 50%,#F2BF40 50% 75%,#8CD973 75%) 1; }
+  .ffbar div { max-width:980px; margin:0 auto; padding:12px 22px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .ffbar a { color:#AAB0BA; text-decoration:none; font-size:0.8rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; margin-left:16px; }
+  .ffbar a:hover, .ffbar a[aria-current] { color:#F2F4F7; }
+  .ffbar a.ffbrand { display:flex; align-items:center; gap:9px; margin-left:0; color:#F2F4F7; letter-spacing:0.16em; font-size:0.9rem; }
+  .ffbar img { width:26px; height:26px; border-radius:6px; }
 </style>
 </head>
 <body>
+<header class="ffbar"><div><a class="ffbrand" href="/"><img src="/assets/icon-180.png" alt="">FOURFOLD</a><nav><a href="/guide/" aria-current="page">Guide</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav></div></header>
 <main>
 
 <h1>FOURFOLD</h1>
